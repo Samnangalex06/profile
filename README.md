@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Sam Nangalex (Moew)</h1>
+<h1 align="center">Hi, I'm Sam Nangalex</h1>
 <p align="center">Computer Science Engineering student focused on cybersecurity, networking, and web application security</p>
 
 <p align="center">
