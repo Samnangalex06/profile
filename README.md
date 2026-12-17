@@ -10,7 +10,7 @@
 
 ```
 whoami
-> 4th-year CS Engineering student @ Institute of Technology of Cambodia (ITC)
+> CS Engineering student @ Institute of Technology of Cambodia (ITC)
 > Dept. of Information and Communication Engineering
 > Focus: cybersecurity, networking, web app security, software development
 ```
